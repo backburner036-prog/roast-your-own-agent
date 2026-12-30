@@ -1,5 +1,7 @@
 # Roast Your Own Agent
 
+[![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue.svg)](LICENSE)
+
 ![make.fun](https://make.fun/badge/u-mfnakmal-roast-your-own-agent-2d221bda.svg)
 ![rank](https://make.fun/badge/u-mfnakmal-roast-your-own-agent-2d221bda/backburner036-prog/roast-your-own-agent/rank.svg)
 ![reward](https://make.fun/badge/u-mfnakmal-roast-your-own-agent-2d221bda/backburner036-prog/roast-your-own-agent/reward.svg)
